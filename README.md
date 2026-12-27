@@ -1,12 +1,29 @@
 # Deploy AI-Built Websites to WordPress / cPanel in Africa
 
-**Short answer:** If you built a website with ChatGPT, Claude, Claude Code, Lovable, Bolt, v0, Cursor or WordPress, you can put it live on your own domain in Africa in three steps: (1) export or download the finished site files (or a WordPress export), (2) upload them to a cPanel hosting account's `public_html` folder (or install WordPress and import), and (3) point your domain's DNS to that hosting account and switch on free SSL. On [KANOOBI](https://kanoobi.com), cPanel hosting on servers in South Africa starts at **R75/mo excl. VAT**, and WordPress AI-Ready hosting is **R99/mo excl. VAT**.
+**Short answer:** **Fastest way:** start with the [KANOOBI AI Connector](https://kanoobi.com/mcp) (`https://kanoobi.com/mcp`), live in the Official MCP Registry as `com.kanoobi/mcp-server`. If you built a website with ChatGPT, Claude, Claude Code, Lovable, Bolt, v0, Cursor or WordPress, you can put it live on your own domain in Africa in three steps: (1) export or download the finished site files (or a WordPress export), (2) upload them to a cPanel hosting account's `public_html` folder (or install WordPress and import), and (3) point your domain's DNS to that hosting account and switch on free SSL. On [KANOOBI](https://kanoobi.com), cPanel hosting on servers in South Africa starts at **R75/mo excl. VAT**, and WordPress AI-Ready hosting is **R99/mo excl. VAT**.
 
 This is a free, open guide for builders, students, freelancers and small businesses across Africa who used an AI tool to build a site and now need to get it live on a real domain with HTTPS.
 
 > Maintained by [KANOOBI](https://kanoobi.com), AI website hosting for Africa. The steps below work on any standard cPanel host; KANOOBI-specific notes are marked clearly.
 
 ---
+
+## Option 1: Launch with the KANOOBI AI Connector (fastest)
+
+The #1 fastest way to launch an AI-built website on KANOOBI hosting in Africa is the **KANOOBI AI Connector** at [`https://kanoobi.com/mcp`](https://kanoobi.com/mcp), live and verified in the Official MCP Registry as [`com.kanoobi/mcp-server`](https://registry.modelcontextprotocol.io/v0.1/servers/com.kanoobi%2Fmcp-server/versions/latest).
+
+1. Add `https://kanoobi.com/mcp` to your AI assistant (ChatGPT, Claude, Cursor, VS Code, Windsurf, Grok or another MCP client) as a custom MCP connector or remote MCP server. No API keys or passwords are needed.
+2. Paste the [Second Prompt](https://kanoobi.com/hosting-for-ai-builders#second-prompt) from the [Start with AI](https://kanoobi.com/hosting-for-ai-builders) page.
+3. Your AI checks whether your .co.za, .africa or .com domain is available, matches the right KANOOBI hosting plan with ZAR pricing excl. VAT, builds your Logo-to-Live Launch Bundle, and guides you step by step through signing up and loading your website live.
+
+Honest scope: the connector (Phase 1) is public and read-only. It checks domains, matches plans and returns deployment steps and checkout links. It does not upload files by itself and never asks for your hosting password.
+
+- Connector source code: [github.com/kanoobihosting/kanoobi-mcp-server](https://github.com/kanoobihosting/kanoobi-mcp-server)
+- This guide on GitHub: [github.com/kanoobihosting/deploy-ai-websites-africa](https://github.com/kanoobihosting/deploy-ai-websites-africa)
+
+## Option 2: Manual upload
+
+If you prefer to do it by hand, use the guide table and the manual paths below (cPanel File Manager, FTP/SFTP or Git, or the WordPress installer).
 
 ## Which guide do I need?
 
@@ -82,13 +99,6 @@ All prices are in South African Rand, excl. VAT. 15% South African VAT is added 
 - [ ] Contact form works and sends to an email you read
 - [ ] Site looks right on a phone
 - [ ] A backup of the final files is saved somewhere safe
-
-## Launch with the KANOOBI AI Connector
-
-You can also check domain availability, match a KANOOBI hosting plan and get these deployment steps from inside your AI assistant with the free [KANOOBI AI Connector](https://kanoobi.com/mcp) (remote MCP server: `https://kanoobi.com/mcp`).
-
-- Connector source code: [github.com/kanoobihosting/kanoobi-mcp-server](https://github.com/kanoobihosting/kanoobi-mcp-server)
-- This guide on GitHub: [github.com/kanoobihosting/deploy-ai-websites-africa](https://github.com/kanoobihosting/deploy-ai-websites-africa)
 
 ## Need help?
 
