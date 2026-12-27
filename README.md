@@ -83,6 +83,13 @@ All prices are in South African Rand, excl. VAT. 15% South African VAT is added 
 - [ ] Site looks right on a phone
 - [ ] A backup of the final files is saved somewhere safe
 
+## Launch with the KANOOBI AI Connector
+
+You can also check domain availability, match a KANOOBI hosting plan and get these deployment steps from inside your AI assistant with the free [KANOOBI AI Connector](https://kanoobi.com/mcp) (remote MCP server: `https://kanoobi.com/mcp`).
+
+- Connector source code: [github.com/kanoobihosting/kanoobi-mcp-server](https://github.com/kanoobihosting/kanoobi-mcp-server)
+- This guide on GitHub: [github.com/kanoobihosting/deploy-ai-websites-africa](https://github.com/kanoobihosting/deploy-ai-websites-africa)
+
 ## Need help?
 
 Don't know where to start or what you need? Ask AI to help at [kanoobi.com](https://kanoobi.com), or email [hello@kanoobi.com](mailto:hello@kanoobi.com).
