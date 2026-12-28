@@ -35,6 +35,7 @@ If you prefer to do it by hand, use the guide table and the manual paths below (
 | Cursor | Any project in a code editor | [guides/cursor-ai-site-deployment.md](guides/cursor-ai-site-deployment.md) |
 | A phone only (no laptop) | WordPress | [guides/phone-first-wordpress-africa.md](guides/phone-first-wordpress-africa.md) |
 | Any of the above, stuck on domain / HTTPS | DNS and SSL | [guides/dns-and-ssl-checklist-africa.md](guides/dns-and-ssl-checklist-africa.md) |
+| Something went wrong after upload | Errors such as 404, 403, 500, blank page, SSL | [guides/common-errors-ai-site-live-cpanel-wordpress.md](guides/common-errors-ai-site-live-cpanel-wordpress.md) |
 
 ---
 
