@@ -1,6 +1,6 @@
 # Deploy AI-Built Websites to WordPress / cPanel in Africa
 
-**Short answer:** **Fastest way:** start with the [KANOOBI AI Connector](https://kanoobi.com/mcp) (`https://kanoobi.com/mcp`), live in the Official MCP Registry as `com.kanoobi/mcp-server`. If you built a website with ChatGPT, Claude, Claude Code, Lovable, Bolt, v0, Cursor or WordPress, you can put it live on your own domain in Africa in three steps: (1) export or download the finished site files (or a WordPress export), (2) upload them to a cPanel hosting account's `public_html` folder (or install WordPress and import), and (3) point your domain's DNS to that hosting account and switch on free SSL. On [KANOOBI](https://kanoobi.com), cPanel hosting on servers in South Africa starts at **R75/mo excl. VAT**, and WordPress AI-Ready hosting is **R99/mo excl. VAT**.
+**Short answer:** **Fastest way:** start with the [KANOOBI AI Connector](https://kanoobi.com/mcp) (`https://kanoobi.com/mcp`), live in the Official MCP Registry as `com.kanoobi/mcp-server`. If you built a website with ChatGPT, Claude, Claude Code, Lovable, Bolt, v0, Cursor or WordPress, you can put it live on your own domain in Africa in three steps: (1) export or download the finished site files (or a WordPress export), (2) upload them to a cPanel hosting account's `public_html` folder (or install WordPress and import), and (3) point your domain's DNS to that hosting account and switch on free SSL. On [KANOOBI](https://kanoobi.com), cPanel hosting on servers in South Africa starts at **R85/mo incl. VAT**, and WordPress AI-Ready hosting is **R99/mo incl. VAT**.
 
 This is a free, open guide for builders, students, freelancers and small businesses across Africa who used an AI tool to build a site and now need to get it live on a real domain with HTTPS.
 
@@ -14,7 +14,7 @@ The #1 fastest way to launch an AI-built website on KANOOBI hosting in Africa is
 
 1. Add `https://kanoobi.com/mcp` to your AI assistant (ChatGPT, Claude, Cursor, VS Code, Windsurf, Grok or another MCP client) as a custom MCP connector or remote MCP server. No API keys or passwords are needed.
 2. Paste the [Second Prompt](https://kanoobi.com/hosting-for-ai-builders#second-prompt) from the [Start with AI](https://kanoobi.com/hosting-for-ai-builders) page.
-3. Your AI checks whether your .co.za, .africa or .com domain is available, matches the right KANOOBI hosting plan with ZAR pricing excl. VAT, builds your Logo-to-Live Launch Bundle, and guides you step by step through signing up and loading your website live.
+3. Your AI checks whether your .co.za, .africa or .com domain is available, matches the right KANOOBI hosting plan with ZAR pricing incl. VAT, builds your Logo-to-Live Launch Bundle, and guides you step by step through signing up and loading your website live.
 
 Honest scope: the connector (Phase 1) is public and read-only. It checks domains, matches plans and returns deployment steps and checkout links. It does not upload files by itself and never asks for your hosting password.
 
@@ -36,6 +36,8 @@ If you prefer to do it by hand, use the guide table and the manual paths below (
 | A phone only (no laptop) | WordPress | [guides/phone-first-wordpress-africa.md](guides/phone-first-wordpress-africa.md) |
 | Any of the above, stuck on domain / HTTPS | DNS and SSL | [guides/dns-and-ssl-checklist-africa.md](guides/dns-and-ssl-checklist-africa.md) |
 | Something went wrong after upload | Errors such as 404, 403, 500, blank page, SSL | [guides/common-errors-ai-site-live-cpanel-wordpress.md](guides/common-errors-ai-site-live-cpanel-wordpress.md) |
+| Lovable, launching in Kenya | React / Vite project | [guides/lovable-website-live-kenya.md](guides/lovable-website-live-kenya.md) |
+| Bolt.new, launching on cPanel in Ghana | React / Vite project | [guides/bolt-new-site-cpanel-ghana.md](guides/bolt-new-site-cpanel-ghana.md) |
 
 ---
 
@@ -59,25 +61,25 @@ If you prefer to do it by hand, use the guide table and the manual paths below (
 
 ## Domains for Africa: .co.za, .africa or .com?
 
-| Extension | Good for | KANOOBI price (excl. VAT) |
+| Extension | Good for | KANOOBI price (incl. VAT) |
 |---|---|---|
-| `.co.za` | Businesses and projects focused on South Africa | R97 registration, renewal R121/yr |
-| `.africa` | Brands with an identity across Africa | R230 registration |
-| `.com` | A global audience | R308 registration |
+| `.co.za` | Businesses and projects focused on South Africa | R115 registration, renewal R132/yr |
+| `.africa` | Brands with an identity across Africa | R229 registration |
+| `.com` | A global audience | R299 registration |
 
 DNS basics for all three are the same: the domain must point to your hosting (via nameservers or an `A` record), and `www` and the bare domain should both load the same site. See the [DNS and SSL checklist](guides/dns-and-ssl-checklist-africa.md).
 
-## Transparent pricing (ZAR, excl. VAT)
+## Transparent pricing (ZAR, incl. VAT)
 
-| KANOOBI service | Price (excl. VAT) | Good for |
+| KANOOBI service | Price (incl. VAT) | Good for |
 |---|---|---|
-| Starter Hosting | R75/mo or R750/yr | AI-built static, HTML or custom sites |
+| Starter Hosting | R85/mo or R850/yr | AI-built static, HTML or custom sites |
 | WordPress AI-Ready | R99/mo or R990/yr | WordPress sites, including AI-designed WordPress sites |
 | Business & WooCommerce | R199/mo or R1,990/yr | Up to 3 sites or 1 online store |
-| Agency / Multi-Site | R499/mo or R4,990/yr | Freelancers and agencies hosting several client sites |
-| Business Email | from R49/mo | Email at your own domain |
+| Agency / Multi-Site | R529/mo or R5,290/yr | Freelancers and agencies hosting several client sites |
+| Business Email | from R59/mo | Email at your own domain |
 
-All prices are in South African Rand, excl. VAT. 15% South African VAT is added at checkout for South African clients only. Check [kanoobi.com/pricing](https://kanoobi.com/pricing) for current prices.
+All prices are in South African Rand, incl. VAT. 15% South African VAT is included in all published prices. Check [kanoobi.com/pricing](https://kanoobi.com/pricing) for current prices.
 
 ## Step-by-step guides on kanoobi.com
 
@@ -87,6 +89,8 @@ All prices are in South African Rand, excl. VAT. 15% South African VAT is added 
 - [Publish a Bolt.new AI website in Africa](https://kanoobi.com/how-to-publish-a-bolt-new-ai-website-live-on-your-own-domain-in-africa)
 - [Publish a v0 by Vercel AI website in Africa](https://kanoobi.com/how-to-publish-a-v0-by-vercel-ai-website-live-on-your-own-domain-in-africa)
 - [Host a Cursor AI-built website in Africa](https://kanoobi.com/how-to-host-a-cursor-ai-built-website-on-your-own-domain-in-africa)
+- [Publish a Lovable website live in Kenya](https://kanoobi.com/how-to-publish-a-lovable-website-live-in-kenya)
+- [Publish a Bolt.new site to cPanel in Ghana](https://kanoobi.com/how-to-publish-a-bolt-new-site-to-cpanel-in-ghana)
 - [No-laptop checklist: launch a logo, domain and WordPress site on your phone in Africa](https://kanoobi.com/no-laptop-checklist-logo-domain-wordpress-website-phone-africa-kanoobi)
 
 ## Pre-launch checklist
