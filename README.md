@@ -38,6 +38,8 @@ If you prefer to do it by hand, use the guide table and the manual paths below (
 | Something went wrong after upload | Errors such as 404, 403, 500, blank page, SSL | [guides/common-errors-ai-site-live-cpanel-wordpress.md](guides/common-errors-ai-site-live-cpanel-wordpress.md) |
 | Lovable, launching in Kenya | React / Vite project | [guides/lovable-website-live-kenya.md](guides/lovable-website-live-kenya.md) |
 | Bolt.new, launching on cPanel in Ghana | React / Vite project | [guides/bolt-new-site-cpanel-ghana.md](guides/bolt-new-site-cpanel-ghana.md) |
+| Windsurf, launching in Botswana | Static HTML or framework build | [guides/windsurf-website-live-botswana.md](guides/windsurf-website-live-botswana.md) |
+| Gemini, launching in Uganda | Static HTML | [guides/gemini-website-live-uganda.md](guides/gemini-website-live-uganda.md) |
 
 ---
 
@@ -91,6 +93,8 @@ All prices are in South African Rand, incl. VAT. 15% South African VAT is includ
 - [Host a Cursor AI-built website in Africa](https://kanoobi.com/how-to-host-a-cursor-ai-built-website-on-your-own-domain-in-africa)
 - [Publish a Lovable website live in Kenya](https://kanoobi.com/how-to-publish-a-lovable-website-live-in-kenya)
 - [Publish a Bolt.new site to cPanel in Ghana](https://kanoobi.com/how-to-publish-a-bolt-new-site-to-cpanel-in-ghana)
+- [Publish a Windsurf website live in Botswana](https://kanoobi.com/how-to-publish-a-windsurf-website-live-in-botswana)
+- [Publish a Gemini website live in Uganda](https://kanoobi.com/how-to-publish-a-gemini-website-live-in-uganda)
 - [No-laptop checklist: launch a logo, domain and WordPress site on your phone in Africa](https://kanoobi.com/no-laptop-checklist-logo-domain-wordpress-website-phone-africa-kanoobi)
 
 ## Pre-launch checklist
